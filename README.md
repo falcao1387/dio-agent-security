@@ -1,30 +1,28 @@
-# DIO Agent Security
+# DIO Agent Security 🔐
 
-Personalização do **DIO Agent** com foco em análise de vulnerabilidades e aprendizado prático em cibersegurança.
+Este repositório faz parte de um desafio da DIO em que estou personalizando o **DIO Agent** para transformá-lo em um mentor de estudos na área de cibersegurança.
 
-Este repositório reúne a documentação do processo de customização, as evidências do desenvolvimento e o espaço destinado ao agente personalizado.
+A ideia é que ele me ajude a entender vulnerabilidades, investigar possíveis falhas e aprender formas de corrigi-las, sempre explicando o raciocínio por trás de cada etapa.
 
-## Objetivo
+## 🎯 Objetivo
 
-Desenvolver uma experiência de aprendizado em que o DIO Agent atue como mentor de cibersegurança, orientando o estudante na identificação, compreensão, avaliação e correção de vulnerabilidades.
+Quero que o agente vá além de simplesmente apontar erros. Meu objetivo é aprender a:
 
-A proposta é incentivar o raciocínio técnico: investigar hipóteses, analisar evidências, compreender o impacto de uma falha e validar possíveis correções — em vez de apenas apresentar respostas prontas.
+- Identificar possíveis vulnerabilidades em códigos e aplicações.
+- Entender como essas falhas acontecem e quais riscos podem trazer.
+- Analisar evidências antes de chegar a uma conclusão.
+- Conhecer boas práticas de segurança.
+- Pensar em formas de corrigir e validar os problemas encontrados.
 
-## Personalização desenvolvida
+## 🛠️ O que estou personalizando
 
-A principal funcionalidade planejada para este projeto é a skill **`vulnerability-analysis`**, destinada a apoiar análises de segurança em códigos e aplicações.
+A principal parte da personalização é a criação da skill **`vulnerability-analysis`**, voltada para análise de vulnerabilidades.
 
-Entre os princípios da skill estão:
+Também estou organizando uma base de conhecimento com conceitos importantes de segurança da informação, vulnerabilidades comuns e boas práticas de proteção de aplicações.
 
-- Conduzir a investigação com perguntas orientadoras e explicações graduais.
-- Adaptar a profundidade técnica ao conhecimento do estudante.
-- Diferenciar vulnerabilidades confirmadas, hipóteses e recomendações.
-- Apresentar evidências, como arquivos e trechos relevantes, sempre que disponíveis.
-- Priorizar correções que eliminem a causa da vulnerabilidade.
-- Incentivar a validação das soluções em ambientes autorizados e controlados.
-- Confirmar o aprendizado ao final da análise.
+A proposta é que o agente funcione como um mentor: fazendo perguntas, dando pistas quando necessário e explicando os conceitos de acordo com meu nível de conhecimento. Assim, consigo participar da análise e aprender durante o processo, em vez de apenas receber a solução pronta.
 
-## Estrutura do repositório
+## 📁 Organização do repositório
 
 ```text
 dio-agent-security/
@@ -35,25 +33,25 @@ dio-agent-security/
     └── README.md
 ```
 
-- **`evidencias/`**: prints e registros visuais das etapas de personalização e testes.
-- **`dio-agent/`**: arquivos do DIO Agent personalizado. O conteúdo do agente será adicionado nesta pasta.
+- **`evidencias/`**: vou colocar prints das etapas que realizar durante o desenvolvimento.
+- **`dio-agent/`**: pasta destinada aos arquivos do DIO Agent depois da personalização.
 
-## Evidências
+## 📸 Evidências
 
-Os registros do processo serão organizados em [evidencias/](evidencias/). Cada imagem deve mostrar uma etapa relevante, como a criação da skill, a atualização das instruções do agente ou a execução de testes.
+Estou organizando os registros do desenvolvimento na pasta [evidencias](evidencias/). Quero documentar as principais etapas, desde a criação da skill até os testes do agente.
 
-## Projeto-base
+## 📚 Projeto original
 
-Este trabalho utiliza como referência o repositório oficial da DIO:
+Estou utilizando como base o repositório disponibilizado pela DIO:
 
 [Digital Innovation One — DIO Agent](https://github.com/digitalinnovationone/dio-agent)
 
-## Uso responsável
+## ⚠️ Uso responsável
 
-As análises devem ser realizadas somente em códigos, aplicações e ambientes para os quais exista autorização. O objetivo deste projeto é educacional e defensivo.
+As análises devem ser feitas somente em sistemas, aplicações e ambientes em que eu tenha autorização para testar. O foco deste projeto é aprendizado e segurança defensiva.
 
-Antes de publicar arquivos, revise o conteúdo para evitar o envio de senhas, tokens, chaves de API, arquivos `.env`, dados pessoais ou informações internas.
+Antes de enviar qualquer arquivo para o GitHub, também preciso conferir se ele não contém senhas, tokens, chaves de API, arquivos `.env` ou informações pessoais.
 
-## Status
+## 📌 Andamento
 
-Repositório de documentação e organização do processo de customização. As evidências e os arquivos do agente serão adicionados conforme o desenvolvimento avançar.
+Este repositório está sendo montado para documentar minha personalização do DIO Agent. Vou acrescentar os arquivos e as evidências conforme avançar no projeto.
