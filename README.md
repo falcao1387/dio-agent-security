@@ -17,7 +17,6 @@ Quero usar o projeto para aprender a identificar falhas, entender seus impactos 
 ```text
 dio-agent-security/
 ├── README.md
-├── .gitignore
 ├── dio-agent/
 │   ├── AGENTS.md
 │   ├── CLAUDE.md
